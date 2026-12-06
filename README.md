@@ -1,4 +1,4 @@
-# Clima y cosechas – Jalisco y Michoacán
+# Clima y cosechas – Chiapas, Chihuahua, Durango, Oaxaca, Puebla, Sinaloa, Veracruz, Zacatecas, Jalisco y Michoacán
 
 Datasets de producción agrícola (SIAP) y clima (NASA POWER) para los municipios de Jalisco y Michoacán, resumidos por **municipio, año y ciclo agrícola**, listos para analizar la relación entre clima y producción.
 
